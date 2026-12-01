@@ -1,6 +1,8 @@
+<div align="center">
+
 # Aryan Nandi
 
-<div align="center">
+
 
 ### Applied AI/ML Developer · Python Engineer · Video Editor
 
