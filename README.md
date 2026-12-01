@@ -118,17 +118,8 @@ Adult Census income classification with a web-based interface.
 
 ---
 
-## `04 / GITHUB ANALYTICS`
 
-<div align="center">
-
-<img src="./github-metrics.svg" width="100%" alt="GitHub profile metrics"/>
-
-</div>
-
----
-
-## `05 / CURRENT FOCUS`
+## `04 / CURRENT FOCUS`
 
 - Applied AI and Machine Learning
 - Computer Vision and Digital Forensics
