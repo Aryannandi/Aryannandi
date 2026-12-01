@@ -1,136 +1,76 @@
-\<!-- ═══════════════════════════════════════════════════════════ -->
+ <div align="center">
 
-\<!--                    ARYAN NANDI                            -->
+# ARYAN NANDI
 
-\<!-- ═══════════════════════════════════════════════════════════ -->
+### Applied AI/ML Developer · Python Engineer · Building Intelligent Systems
 
-\<div align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-Aryannandi-181717?style=for-the-badge&logo=github)](https://github.com/Aryannandi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aryan-nandi-5532262a8/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryannandi73@gmail.com)
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:050505,50:101827,100:00E5FF&text=ARYAN%20NANDI&fontColor=FFFFFF&fontSize=55&fontAlignY=45&desc=BUILDING%20INTELLIGENT%20SYSTEMS&descAlignY=65&descSize=14](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:050505,50:101827,100:00E5FF\&text=ARYAN%20NANDI\&fontColor=FFFFFF\&fontSize=55\&fontAlignY=45\&desc=BUILDING%20INTELLIGENT%20SYSTEMS\&descAlignY=65\&descSize=14)" width="100%"/>
-
-\<a href="[https://github.com/Aryannandi](https://github.com/Aryannandi)">
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Applied+AI%2FML+Developer;Computer+Vision+%7C+LLMs+%7C+RAG;Python+%7C+FastAPI+%7C+Machine+Learning;Turning+Ideas+Into+Working+Systems](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=600\&lines=Applied+AI%2FML+Developer;Computer+Vision+%7C+LLMs+%7C+RAG;Python+%7C+FastAPI+%7C+Machine+Learning;Turning+Ideas+Into+Working+Systems)" />
-\</a>
-
-\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=Aryannandi&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Aryannandi\&style=for-the-badge\&color=00E5FF\&label=PROFILE+VIEWS)"/> \<a href="[https://github.com/Aryannandi?tab=followers](https://github.com/Aryannandi?tab=followers)"> \<img src="[https://img.shields.io/github/followers/Aryannandi?style=for-the-badge&color=161B22&labelColor=161B22&logo=github](https://img.shields.io/github/followers/Aryannandi?style=for-the-badge\&color=161B22\&labelColor=161B22\&logo=github)"/> \</a> \<a href="[https://github.com/Aryannandi?tab=repositories](https://github.com/Aryannandi?tab=repositories)"> \<img src="[https://img.shields.io/badge/Repositories-Explore-00E5FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Repositories-Explore-00E5FF?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\</div>
+</div>
 
 ---
 
-## `whoami`
+## `01 / SYSTEM PROFILE`
 
 ```python
 class AryanNandi:
+    def __init__(self):
+        self.role = "Applied AI/ML Developer"
+        self.primary_language = "Python"
+        self.focus = [
+            "Machine Learning",
+            "Computer Vision",
+            "LLM Applications",
+            "Retrieval-Augmented Generation",
+            "Backend Development"
+        ]
+        self.current_direction = "Engineering practical AI systems"
 
-    role = "Applied AI/ML Developer"
-    location = "India"
-
-    interests = [
-        "Computer Vision",
-        "Machine Learning",
-        "Large Language Models",
-        "Retrieval-Augmented Generation",
-        "Intelligent Systems"
-    ]
-
-    currently_building = [
-        "Forensic Image & Document Analysis",
-        "RAG-based AI Applications",
-        "Machine Learning Pipelines"
-    ]
-
-    philosophy = "Build. Experiment. Understand. Improve."
+    def build(self):
+        return "Research → Design → Implement → Evaluate → Improve"
 ```
 
-## `tech_stack`
+I build software around machine learning, computer vision, and language models — with an emphasis on practical implementation, measurable evaluation, and reliable system behaviour.
 
-\<div align="center">
-
-### LANGUAGES
-
-\<img src="[https://skillicons.dev/icons?i=python,java,js,sql&theme=dark](https://skillicons.dev/icons?i=python,java,js,sql\&theme=dark)"/>
-
-### AI / MACHINE LEARNING
-
-\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn\&theme=dark)"/>
-
-### BACKEND / DEVELOPMENT
-
-\<img src="[https://skillicons.dev/icons?i=fastapi,django,flask,html,css&theme=dark](https://skillicons.dev/icons?i=fastapi,django,flask,html,css\&theme=dark)"/>
-
-### TOOLS / PLATFORMS
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,aws,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,docker,aws,linux\&theme=dark)"/>
-
-\</div>
-
-### AI ECOSYSTEM
-
-
-
-
-\
-
+My interests include local-first AI applications, intelligent document analysis, retrieval systems, and Python-based backend services.
 
 ---
 
-## `featured_projects`
+## `02 / ENGINEERING STACK`
 
-| PROJECT                               | DESCRIPTION                                                            |
-| :------------------------------------ | :--------------------------------------------------------------------- |
-| 🔬 **L-FDIE**                         | Local forensic image and document examination system                   |
-| 🧠 **RAG AI Assistant**               | Retrieval-augmented AI with semantic search and policy-aware responses |
-| 📊 **Student Performance Prediction** | ML-based academic performance and risk prediction                      |
-| ⚙️ **Income Prediction Pipeline**     | End-to-end machine learning classification pipeline                    |
+**Languages**
 
-[Explore all repositories →](https://github.com/Aryannandi?tab=repositories)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Machine Learning & Data**
+
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+**AI & Computer Vision**
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+**Backend & Application Development**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Developer Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## `github_analytics`
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Aryannandi&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=00E5FF&text_color=9CA3AF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Aryannandi\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00E5FF\&icon_color=00E5FF\&text_color=9CA3AF\&rank_icon=github)"/>
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Aryannandi&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=9CA3AF](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryannandi\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00E5FF\&text_color=9CA3AF)"/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Aryannandi&theme=transparent&hide_border=true&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF](https://streak-stats.demolab.com?user=Aryannandi\&theme=transparent\&hide_border=true\&ring=00E5FF\&fire=00E5FF\&currStreakLabel=00E5FF)"/>
-
-\</div>
-
----
-
-## `contribution_activity`
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Aryannandi&bg_color=00000000&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Aryannandi\&bg_color=00000000\&color=00E5FF\&line=00E5FF\&point=FFFFFF\&area=true\&hide_border=true)" width="100%"/>
-
-\</div>
-
----
-
-## `connect`
-
-\<div align="center">
-
-\<a href="[https://www.linkedin.com/in/aryan-nandi-5532262a8/](https://www.linkedin.com/in/aryan-nandi-5532262a8/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:aryannandi73\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-\<a href="[https://github.com/Aryannandi](https://github.com/Aryannandi)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\<br/>\<br/>
-
-**"The best way to understand a system is to build one."**
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,100:050505&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:00E5FF,100:050505\&height=3\&section=footer)" width="100%"/>
-
-\</div>
+## `03 / SELECTED
