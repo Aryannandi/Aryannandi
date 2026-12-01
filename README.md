@@ -73,4 +73,115 @@ My interests include local-first AI applications, intelligent document analysis,
 
 ---
 
-## `03 / SELECTED
+## `03 / SELECTED ENGINEERING PROJECTS`
+
+### 01 — L-FDIE
+**Local Forensic Document & Image Examination**
+
+A local-first forensic analysis application focused on examining suspicious images and documents through multiple analytical techniques.
+
+- Image analysis using Error Level Analysis (ELA), entropy, and spatial characteristics.
+- Document examination with PDF and image format support.
+- Tile-based analysis for identifying potentially manipulated regions.
+- FastAPI-based backend architecture.
+- Designed around local processing and privacy-conscious operation.
+
+`Python` `FastAPI` `Computer Vision` `Digital Forensics`
+
+**Status:** In development
+
+---
+
+### 02 — RAG AI Assistant
+**Retrieval-Augmented Generation & Policy-Aware Responses**
+
+An AI assistant built around retrieval, contextual reasoning, and rule-based response constraints.
+
+- Gemini API integration.
+- Semantic retrieval using `all-MiniLM-L6-v2`.
+- Policy precedence and controlled response behaviour.
+- Structured order lookup and safe action handling.
+- Evaluation-driven development with a reported 19/20 test result.
+
+`Python` `LLMs` `RAG` `Sentence Transformers` `Gemini API`
+
+[View Repository](https://github.com/Aryannandi/Rag-project/tree/main/ai-agent-intern-test)
+
+---
+
+### 03 — Student Performance Prediction
+**Machine Learning-Based Academic Risk Analysis**
+
+A machine learning application exploring student performance prediction and academic risk classification.
+
+- Random Forest classification for identifying academic failure risk.
+- Linear Regression for exam score prediction.
+- Streamlit-based application interface.
+- Evaluation using accuracy, precision, and F1-score.
+
+**Classification evaluation:** 0.76 accuracy · 0.80 precision · 0.625 F1-score
+
+`Python` `Scikit-learn` `Pandas` `Streamlit`
+
+---
+
+### 04 — Income Prediction Pipeline
+**Adult Census Income Classification**
+
+A machine learning pipeline that predicts income categories using demographic and employment-related features.
+
+- Data preprocessing and feature preparation.
+- Classification model development and evaluation.
+- Web interface built with HTML, CSS, and JavaScript.
+- Python-based prediction backend.
+
+`Python` `Scikit-learn` `Machine Learning` `HTML` `JavaScript`
+
+[View Repository](https://github.com/Aryannandi/mlpipelines)
+
+---
+
+## `04 / ENGINEERING INTERESTS`
+
+| Domain | Areas of exploration |
+|:---|:---|
+| Machine Learning | Classification, regression, model evaluation |
+| Computer Vision | Image analysis, manipulation detection, feature extraction |
+| LLM Engineering | RAG, embeddings, retrieval, prompt evaluation |
+| Backend Systems | APIs, application architecture, local processing |
+| AI Applications | Practical workflows, automation, intelligent interfaces |
+
+---
+
+## `05 / CURRENT FOCUS`
+
+```text
+[01] Developing L-FDIE into a functional forensic analysis system
+[02] Improving computer vision and image analysis techniques
+[03] Building reliable LLM and retrieval-based applications
+[04] Strengthening backend architecture and model evaluation
+```
+
+---
+
+## `06 / GITHUB ACTIVITY`
+
+<div align="center">
+
+![GitHub Profile Views](https://komarev.com/ghpvc/?username=Aryannandi&style=flat-square&color=0e8a8a&label=PROFILE+VIEWS)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aryannandi&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryannandi&layout=compact&hide_border=true&theme=github_dark)
+
+</div>
+
+---
+
+<div align="center">
+
+**BUILD · TEST · MEASURE · ITERATE**
+
+*Engineering systems that solve real problems.*
+
+</div>
