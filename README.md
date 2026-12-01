@@ -1,12 +1,12 @@
- <div align="center">
+# Aryan Nandi
 
-# ARYAN NANDI
+<div align="center">
 
-### Applied AI/ML Developer · Python Engineer · Building Intelligent Systems
+### Applied AI/ML Developer · Python Engineer · Video Editor
 
-[![GitHub](https://img.shields.io/badge/GitHub-Aryannandi-181717?style=for-the-badge&logo=github)](https://github.com/Aryannandi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aryan-nandi-5532262a8/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryannandi73@gmail.com)
+Building practical AI systems, intelligent applications, and visual experiences.
+
+[GitHub](https://github.com/Aryannandi) · [LinkedIn](https://www.linkedin.com/in/aryan-nandi-5532262a8/) · [Email](mailto:aryannandi73@gmail.com)
 
 </div>
 
@@ -18,73 +18,69 @@
 class AryanNandi:
     def __init__(self):
         self.role = "Applied AI/ML Developer"
-        self.primary_language = "Python"
-        self.focus = [
+        self.languages = ["Python", "JavaScript"]
+        self.interests = [
+            "Artificial Intelligence",
             "Machine Learning",
             "Computer Vision",
-            "LLM Applications",
-            "Retrieval-Augmented Generation",
-            "Backend Development"
+            "Intelligent Systems",
+            "Video Editing"
         ]
-        self.current_direction = "Engineering practical AI systems"
+        self.tools = [
+            "FastAPI",
+            "Streamlit",
+            "Git",
+            "DaVinci Resolve"
+        ]
 
-    def build(self):
-        return "Research → Design → Implement → Evaluate → Improve"
+    def current_focus(self):
+        return [
+            "Building practical AI applications",
+            "Developing local-first forensic tools",
+            "Improving ML deployment workflows",
+            "Creating high-quality visual content"
+        ]
 ```
 
-I build software around machine learning, computer vision, and language models — with an emphasis on practical implementation, measurable evaluation, and reliable system behaviour.
-
-My interests include local-first AI applications, intelligent document analysis, retrieval systems, and Python-based backend services.
-
----
-
-## `02 / ENGINEERING STACK`
+## `02 / TECH STACK`
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Machine Learning & Data**
+**AI / Machine Learning**
 
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-**AI & Computer Vision**
+**Backend / Applications**
 
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-**Backend & Application Development**
+**Tools & Creative**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Developer Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white)
 
 ---
 
-## `03 / SELECTED ENGINEERING PROJECTS`
+## `03 / FEATURED PROJECTS`
 
-### 01 — L-FDIE
-**Local Forensic Document & Image Examination**
+### 01. L-FDIE — Local Forensic Document & Image Examination
 
-A local-first forensic analysis application focused on examining suspicious images and documents through multiple analytical techniques.
+**Local-first forensic analysis system**
 
-- Image analysis using Error Level Analysis (ELA), entropy, and spatial characteristics.
-- Document examination with PDF and image format support.
-- Tile-based analysis for identifying potentially manipulated regions.
-- FastAPI-based backend architecture.
-- Designed around local processing and privacy-conscious operation.
+- Image manipulation analysis using Error Level Analysis (ELA).
+- Entropy and spatial characteristic analysis.
+- Document and image examination workflows.
+- Tile-based localization for suspicious regions.
+- FastAPI backend with local processing architecture.
 
 `Python` `FastAPI` `Computer Vision` `Digital Forensics`
 
@@ -92,96 +88,83 @@ A local-first forensic analysis application focused on examining suspicious imag
 
 ---
 
-### 02 — RAG AI Assistant
-**Retrieval-Augmented Generation & Policy-Aware Responses**
+### 02. RAG AI Assistant
 
-An AI assistant built around retrieval, contextual reasoning, and rule-based response constraints.
+**Retrieval-augmented assistant with structured action handling**
 
-- Gemini API integration.
+- Gemini-powered conversational system.
 - Semantic retrieval using `all-MiniLM-L6-v2`.
-- Policy precedence and controlled response behaviour.
+- Policy precedence and instruction handling.
 - Structured order lookup and safe action handling.
-- Evaluation-driven development with a reported 19/20 test result.
+- Evaluation score: 19/20 in the reported test set.
 
-`Python` `LLMs` `RAG` `Sentence Transformers` `Gemini API`
+`Python` `Gemini` `RAG` `Sentence Transformers`
 
 [View Repository](https://github.com/Aryannandi/Rag-project/tree/main/ai-agent-intern-test)
 
 ---
 
-### 03 — Student Performance Prediction
-**Machine Learning-Based Academic Risk Analysis**
+### 03. Student Performance Prediction
 
-A machine learning application exploring student performance prediction and academic risk classification.
+**Machine learning system for academic performance analysis**
 
-- Random Forest classification for identifying academic failure risk.
+- Random Forest classification for student failure-risk prediction.
 - Linear Regression for exam score prediction.
-- Streamlit-based application interface.
-- Evaluation using accuracy, precision, and F1-score.
-
-**Classification evaluation:** 0.76 accuracy · 0.80 precision · 0.625 F1-score
+- Streamlit interface for model interaction.
+- Reported classifier metrics:
+  - Accuracy: 0.76
+  - Precision: 0.80
+  - F1-score: 0.625
 
 `Python` `Scikit-learn` `Pandas` `Streamlit`
 
 ---
 
-### 04 — Income Prediction Pipeline
-**Adult Census Income Classification**
+### 04. Income Prediction Pipeline
 
-A machine learning pipeline that predicts income categories using demographic and employment-related features.
+**Adult Census income classification**
 
-- Data preprocessing and feature preparation.
-- Classification model development and evaluation.
-- Web interface built with HTML, CSS, and JavaScript.
+- Machine learning pipeline for income prediction.
 - Python-based prediction backend.
+- HTML, CSS and JavaScript frontend.
+- Model-driven predictions through a web interface.
 
-`Python` `Scikit-learn` `Machine Learning` `HTML` `JavaScript`
+`Python` `Machine Learning` `HTML` `CSS` `JavaScript`
 
 [View Repository](https://github.com/Aryannandi/mlpipelines)
 
 ---
 
-## `04 / ENGINEERING INTERESTS`
-
-| Domain | Areas of exploration |
-|:---|:---|
-| Machine Learning | Classification, regression, model evaluation |
-| Computer Vision | Image analysis, manipulation detection, feature extraction |
-| LLM Engineering | RAG, embeddings, retrieval, prompt evaluation |
-| Backend Systems | APIs, application architecture, local processing |
-| AI Applications | Practical workflows, automation, intelligent interfaces |
-
----
-
-## `05 / CURRENT FOCUS`
-
-```text
-[01] Developing L-FDIE into a functional forensic analysis system
-[02] Improving computer vision and image analysis techniques
-[03] Building reliable LLM and retrieval-based applications
-[04] Strengthening backend architecture and model evaluation
-```
-
----
-
-## `06 / GITHUB ACTIVITY`
+## `04 / GITHUB ANALYTICS`
 
 <div align="center">
 
-![GitHub Profile Views](https://komarev.com/ghpvc/?username=Aryannandi&style=flat-square&color=0e8a8a&label=PROFILE+VIEWS)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Aryannandi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics" />
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aryannandi&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryannandi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryannandi&layout=compact&hide_border=true&theme=github_dark)
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Aryannandi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=Aryannandi&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" />
 
 </div>
 
 ---
 
+## `05 / CURRENT FOCUS`
+
+- Applied AI and machine learning.
+- Computer vision and digital forensics.
+- Retrieval-augmented generation and AI agents.
+- Building reliable, usable AI applications.
+- Video editing, storytelling and motion graphics with DaVinci Resolve.
+
+---
+
 <div align="center">
 
-**BUILD · TEST · MEASURE · ITERATE**
+### `BUILD • EXPERIMENT • IMPROVE`
 
-*Engineering systems that solve real problems.*
+![Profile Views](https://komarev.com/ghpvc/?username=Aryannandi&style=flat-square&color=blue)
 
 </div>
