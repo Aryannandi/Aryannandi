@@ -1,12 +1,10 @@
-<div align="center">
+ <div align="center">
 
-# Aryan Nandi
+# ARYAN NANDI
 
+### APPLIED AI/ML DEVELOPER · PYTHON ENGINEER · VIDEO EDITOR
 
-
-### Applied AI/ML Developer · Python Engineer · Video Editor
-
-Building practical AI systems, intelligent applications, and visual experiences.
+Building intelligent applications and practical machine learning systems.
 
 [GitHub](https://github.com/Aryannandi) · [LinkedIn](https://www.linkedin.com/in/aryan-nandi-5532262a8/) · [Email](mailto:aryannandi73@gmail.com)
 
@@ -14,126 +12,109 @@ Building practical AI systems, intelligent applications, and visual experiences.
 
 ---
 
-## `01 / SYSTEM PROFILE`
+## `01 / ABOUT`
 
 ```python
 class AryanNandi:
-    def __init__(self):
-        self.role = "Applied AI/ML Developer"
-        self.languages = ["Python", "JavaScript"]
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Computer Vision",
-            "Intelligent Systems",
-            "Video Editing"
-        ]
-        self.tools = [
-            "FastAPI",
-            "Streamlit",
-            "Git",
-            "DaVinci Resolve"
-        ]
+    role = "Applied AI/ML Developer"
 
-    def current_focus(self):
-        return [
-            "Building practical AI applications",
-            "Developing local-first forensic tools",
-            "Improving ML deployment workflows",
-            "Creating high-quality visual content"
-        ]
+    interests = [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Computer Vision",
+        "RAG & AI Agents",
+        "Digital Forensics",
+        "Video Editing"
+    ]
+
+    currently_building = [
+        "Local forensic analysis systems",
+        "AI-powered applications",
+        "Machine learning pipelines"
+    ]
+
+    creative_tool = "DaVinci Resolve"
 ```
+
+---
 
 ## `02 / TECH STACK`
 
-**Languages**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**LANGUAGES & DATA**
 
-**AI / Machine Learning**
+<img src="https://skillicons.dev/icons?i=python,js" alt="Python and JavaScript"/>
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+**AI / MACHINE LEARNING**
 
-**Backend / Applications**
+<img src="https://skillicons.dev/icons?i=sklearn,pytorch" alt="Machine learning tools"/>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+**BACKEND & DEVELOPMENT**
 
-**Tools & Creative**
+<img src="https://skillicons.dev/icons?i=fastapi,git,github" alt="Backend and development tools"/>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white)
+**CREATIVE TOOLS**
+
+<img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve"/>
+
+</div>
 
 ---
 
 ## `03 / FEATURED PROJECTS`
 
-### 01. L-FDIE — Local Forensic Document & Image Examination
+### 01. L-FDIE
+**Local Forensic Document & Image Examination**
 
-**Local-first forensic analysis system**
+A local-first forensic analysis application for examining potentially manipulated documents and images.
 
-- Image manipulation analysis using Error Level Analysis (ELA).
-- Entropy and spatial characteristic analysis.
-- Document and image examination workflows.
-- Tile-based localization for suspicious regions.
-- FastAPI backend with local processing architecture.
+- Error Level Analysis (ELA)
+- Entropy and spatial analysis
+- PDF and image examination
+- Tile-based suspicious-region localization
+- FastAPI backend and local processing
 
 `Python` `FastAPI` `Computer Vision` `Digital Forensics`
 
-**Status:** In development
-
----
+*Status: In development*
 
 ### 02. RAG AI Assistant
 
-**Retrieval-augmented assistant with structured action handling**
+A retrieval-augmented assistant with structured actions and policy-aware response handling.
 
-- Gemini-powered conversational system.
-- Semantic retrieval using `all-MiniLM-L6-v2`.
-- Policy precedence and instruction handling.
-- Structured order lookup and safe action handling.
-- Evaluation score: 19/20 in the reported test set.
+- Gemini-powered language model integration
+- Semantic retrieval using all-MiniLM-L6-v2
+- Policy precedence and instruction handling
+- Structured order lookup and safe action handling
+- Reported evaluation score: 19/20
 
 `Python` `Gemini` `RAG` `Sentence Transformers`
 
-[View Repository](https://github.com/Aryannandi/Rag-project/tree/main/ai-agent-intern-test)
-
----
+[VIEW REPOSITORY →](https://github.com/Aryannandi/Rag-project/tree/main/ai-agent-intern-test)
 
 ### 03. Student Performance Prediction
 
-**Machine learning system for academic performance analysis**
+Machine learning application for academic performance and risk prediction.
 
-- Random Forest classification for student failure-risk prediction.
-- Linear Regression for exam score prediction.
-- Streamlit interface for model interaction.
-- Reported classifier metrics:
-  - Accuracy: 0.76
-  - Precision: 0.80
-  - F1-score: 0.625
+- Random Forest classification for failure-risk prediction
+- Linear Regression for exam-score prediction
+- Streamlit interface
+- Accuracy: 0.76 · Precision: 0.80 · F1: 0.625
 
-`Python` `Scikit-learn` `Pandas` `Streamlit`
-
----
+`Python` `Scikit-learn` `Streamlit`
 
 ### 04. Income Prediction Pipeline
 
-**Adult Census income classification**
+Adult Census income classification with a web-based interface.
 
-- Machine learning pipeline for income prediction.
-- Python-based prediction backend.
-- HTML, CSS and JavaScript frontend.
-- Model-driven predictions through a web interface.
+- Machine learning prediction pipeline
+- Python backend
+- HTML, CSS and JavaScript frontend
 
-`Python` `Machine Learning` `HTML` `CSS` `JavaScript`
+`Python` `Machine Learning` `JavaScript`
 
-[View Repository](https://github.com/Aryannandi/mlpipelines)
+[VIEW REPOSITORY →](https://github.com/Aryannandi/mlpipelines)
 
 ---
 
@@ -141,13 +122,7 @@ class AryanNandi:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Aryannandi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aryannandi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Aryannandi&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=Aryannandi&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" />
+<img src="./github-metrics.svg" width="100%" alt="GitHub profile metrics"/>
 
 </div>
 
@@ -155,18 +130,18 @@ class AryanNandi:
 
 ## `05 / CURRENT FOCUS`
 
-- Applied AI and machine learning.
-- Computer vision and digital forensics.
-- Retrieval-augmented generation and AI agents.
-- Building reliable, usable AI applications.
-- Video editing, storytelling and motion graphics with DaVinci Resolve.
+- Applied AI and Machine Learning
+- Computer Vision and Digital Forensics
+- RAG systems and AI agents
+- Building reliable AI applications
+- Storytelling, editing and motion graphics
 
 ---
 
 <div align="center">
 
-### `BUILD • EXPERIMENT • IMPROVE`
+### BUILD · EXPERIMENT · IMPROVE
 
-![Profile Views](https://komarev.com/ghpvc/?username=Aryannandi&style=flat-square&color=blue)
+<img src="https://komarev.com/ghpvc/?username=Aryannandi&style=flat-square&color=64748b" alt="Profile views"/>
 
 </div>
